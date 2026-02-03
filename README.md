@@ -47,20 +47,5 @@
 
 ## 📮 Let’s Connect
 
-- 💼 **LinkedIn:** https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME  
-- 💻 **LeetCode:** https://leetcode.com/YOUR-LEETCODE-USERNAME  
-- ✍️ **Medium:** https://medium.com/@YOUR-USERNAME  
-- 🧠 **CodeChef:** https://www.codechef.com/users/YOUR-USERNAME  
-- 🎧 **Spotify:** https://open.spotify.com/user/YOUR-USERNAME
+- 💼 **LinkedIn:** https://www.linkedin.com/in/sayali-pawar-14973932b/  
 
-
-
----
-
-## 📮 Let’s Connect
-
-- 💼 **LinkedIn:** https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME  
-- 💻 **LeetCode:** https://leetcode.com/YOUR-LEETCODE-USERNAME  
-- ✍️ **Medium:** https://medium.com/@YOUR-USERNAME  
-- 🧠 **CodeChef:** https://www.codechef.com/users/YOUR-USERNAME  
-- 🎧 **Spotify:** https://open.spotify.com/user/YOUR-USERNAME
