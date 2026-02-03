@@ -1,16 +1,14 @@
-## Hi there 👋
 
-<!--
-**MeSayali/MeSayali** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 👋 Hi, I'm Sayali Pawar
 
-Here are some ideas to get you started:
+💻 Web Developer | Accessibility Enthusiast  
+🎓 Computer Science Student  
+🌱 Building **A11yView – Web Accessibility Analyzer**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Skills
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb,mysql,python,git,github" />
+</p>
