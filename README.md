@@ -3,7 +3,7 @@
 
 💻 Web Developer | Accessibility Enthusiast  
 🎓 Computer Science Student  
-🌱 Currently building **A11yView – Web Accessibility Analyzer**
+Currently building **A11yView – Web Accessibility Analyzer**
 
 ---
 
